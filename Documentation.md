@@ -1,6 +1,6 @@
-# Inamba Wiki Documentation
-Welcome to official documentation for premium plugins created by [Inamba](https://inamba.com/) and add-ons of **Inamba Market**.
-<br/><br/>
+# Documentation
+Welcome to _official documentation wiki_ for premium plugins created by [Inamba](https://inamba.com/) and Inamba Market Add-Ons.
+<br/><br/><br/>
 
 ### Información general
 
