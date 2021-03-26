@@ -1,5 +1,5 @@
 Welcome to _official documentation wiki_ for premium plugins created by [Inamba](https://inamba.com/) and [Inamba Market](https://market.inamba.com/) Add-Ons and third-party assets (credits includes).
-<br/><br/><br/>
+<br/><br/>
 
 ### Description
 
